@@ -52,7 +52,12 @@
         { numero: 3, titulo: "Prompt CTR, skills e o primeiro agente", disponivel: true },
         { numero: 4, titulo: "Prioridades, processo e skills de persona e anúncios", disponivel: true },
         { numero: 5, titulo: "Processo, procedimento e o otimizador", disponivel: true },
-        { numero: 6, titulo: "Plano de ação e níveis de rastreamento", disponivel: true }
+        { numero: 6, titulo: "Plano de ação e níveis de rastreamento", disponivel: true },
+        { numero: 7, titulo: "Processo, cadeiras e etapas", disponivel: true },
+        { numero: 8, titulo: "Auditoria de campanha passo a passo", disponivel: true },
+        { numero: 9, titulo: "Otimizador de campanha: regras e exceções", disponivel: true },
+        { numero: 10, titulo: "O fofoqueiro: a IA lendo o WhatsApp", disponivel: true },
+        { numero: 11, titulo: "Regras e hierarquia de otimização", disponivel: true }
       ]
     }),
     Object.assign({}, padrao, {
